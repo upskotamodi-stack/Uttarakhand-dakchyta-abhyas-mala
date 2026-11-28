@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="उत्तराखण्ड के कक्षा 8 विद्यार्थियों के लिए हिंदी और English में दक्षता आधारित पेपर अभ्यास।">
+<meta name="theme-color" content="#171044">
+<title>उत्तराखण्ड ज्ञान सागर 8</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700;800&family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="entrance-screen" id="entranceScreen"><div class="entrance-orbit orbit-a"></div><div class="entrance-orbit orbit-b"></div><div class="entrance-sparkles">✦ ✧ 🌸 ✨ 🌺 ✧ ✦</div><div class="entrance-content"><div class="entrance-logo">📚</div><div class="entrance-eyebrow">WELCOME • स्वागत है</div><h1>उत्तराखण्ड ज्ञान सागर 8</h1><h2>उत्तराखण्ड के कक्षा 8 के विद्यार्थियों के लिए</h2><div class="entrance-en">COMPETENCY-BASED PRACTICE</div><p>1 दिसंबर को होने वाले पेपर की तैयारी के लिए<br><b>अभ्यास कीजिए • आत्मविश्वास बढ़ाइए • सफलता पाइए</b></p><p class="entrance-english">Prepare for your Class 8 examination with confidence.<br>Practice every subject and celebrate your progress!</p><button id="enterSiteBtn">अभ्यास शुरू करें  ✨ / START PRACTICE</button><div class="entrance-footer">हिंदी + ENGLISH  •  सभी विषय  •  अध्यायवार अभ्यास</div></div></div><div class="aurora a1"></div><div class="aurora a2"></div>
+<header class="topbar"><div class="brand"><div class="logo">ज्ञ</div><div><b>उत्तराखण्ड ज्ञान सागर 8</b><small>उत्तराखण्ड • दक्षता आधारित अभ्यास • कक्षा 8</small><div class="creator-top">✦ CREATOR: IL VERMA ✦</div></div></div><div class="top-actions"><span class="live-dot"></span><span>ONLINE अभ्यास</span><button id="themeBtn" class="icon-btn" title="थीम बदलें">☼</button></div></header>
+<section class="hero">
+ <div class="hero-copy"><div class="eyebrow">✦ 1 दिसंबर को होने वाले पेपर की तैयारी ✦</div><h1>दक्षता आधारित पेपर <span>कक्षा 8</span><br><em>अभ्यास से सफलता!</em></h1><p>इस अभ्यास से आपको बहुत मदद मिलेगी। हिंदी, गणित, विज्ञान, इतिहास, नागरिक शास्त्र और भूगोल के अध्यायवार प्रश्न हल करें और अपना रंगीन परिणाम प्राप्त करें।</p><div class="hero-pills"><span>⚡ पेपर अभ्यास</span><span>🏆 तुरंत परिणाम</span><span>📱 मोबाइल फ्रेंडली</span></div></div>
+ <div class="hero-art"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="book">📚</div><div class="float f1">＋</div><div class="float f2">✦</div><div class="float f3">÷</div><div class="float f4">★</div></div>
+</section>
+<main class="wrap">
+ <section class="stats" id="stats"></section>
+ <div class="section-head"><div><span class="eyebrow">YOUR CLASSROOM</span><h2>अपना विषय चुनिए</h2><p>हर विषय के अध्यायों में अभ्यास उपलब्ध है।</p></div><div class="searchbox">⌕ <input id="search" placeholder="प्रश्न खोजें..." aria-label="प्रश्न खोजें"></div></div>
+ <nav id="subjectNav" class="subject-grid"></nav>
+ <section class="practice-panel">
+  <div class="panel-head"><div><span class="eyebrow">PRACTICE ZONE</span><h2 id="activeTitle">हिंदी अभ्यास</h2><p id="activeDesc">अध्याय चुनकर प्रश्न शुरू करें</p></div><div class="mode-tag">✦ स्मार्ट टेस्ट</div></div>
+  <div class="toolbar"><label>अध्याय <select id="chapterSelect"></select></label><label>प्रश्न क्रम <select id="sortSelect"><option value="normal">क्रम से</option><option value="random">रैंडम</option></select></label><button id="restart" class="soft-btn">↻ फिर से शुरू</button></div>
+  <div class="chapter-strip-wrap"><div class="chapter-strip-title">🌈 इस विषय के सभी अध्याय</div><nav id="chapterNav" class="chapter-strip" aria-label="अध्याय चुनें"></nav></div>
+  <div class="progress-row"><span id="progressText">प्रश्न 1</span><span id="scoreText">स्कोर 0</span></div><div class="progress"><i id="progressBar"></i></div>
+  <div id="quizArea"></div>
+  <div class="quiz-footer"><button id="prevBtn" class="soft-btn">← पिछला</button><span id="counter"></span><button id="nextBtn" class="primary-btn">अगला प्रश्न →</button></div>
+ </section>
+ <section class="features"><div><span>💡</span><b>तुरंत समाधान</b><small>उत्तर चुनते ही सही विकल्प देखें</small></div><div><span>🏆</span><b>अपनी प्रगति</b><small>स्कोर और हल किए प्रश्न गिनें</small></div><div><span>🌈</span><b>रंगीन अनुभव</b><small>हल्का, आकर्षक और आसान इंटरफेस</small></div></section>
+</main>
+<footer><div class="footer-brand">उत्तराखण्ड ज्ञान सागर 8</div><p>कक्षा 8 • हिंदी | गणित | विज्ञान | इतिहास | नागरिक शास्त्र | भूगोल</p><small>शैक्षिक अभ्यास हेतु • सामग्री आपके दिए गए प्रश्न-पत्रों से व्यवस्थित की गई है</small><div class="creator">CREATED BY IL VERMA • ज्ञान से सफलता तक</div></footer>
+<script src="app.js"></script>
+</body></html>
